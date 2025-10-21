@@ -1,0 +1,98 @@
+/* General Styles */
+body {
+  font-family: 'Poppins' , sans-serif;
+  transition: background 0.4s , color 0.4s;
+}
+
+/* Light Theme*/
+body.bg-light {
+  background-color: #f8f9fa !important;
+  color: #212529;
+}
+
+/* Dark Theme*/
+bady.bg-dark {
+  background-color: #121212 !important;
+  color: #f8f9fa;
+}
+
+/* Styles Card */
+.card {
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+}
+
+/* Input Focus Effect */
+input:focus {
+  border-color: #0d6efd !important;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* Task Item Style */
+#taskList .list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transform: all 0.3s ease;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  padding: 12px 16px;
+}
+
+#taskList .list-group-item.completed {
+  background-color: rgba(25, 135, 84, 0.1);
+  color: #6c757d;
+  text-decoration: line-through;
+}
+
+/* Action Buttons */
+.task-actions button {
+  background: transparent;
+  color: #555;
+  border: none;
+  margin-left: 8px;
+  transition: all 0.3s ease;
+}
+
+.task-actions button:hover {
+  transform: scale(1.2);
+  color: #0d6efd;
+}
+
+/* Theme Toggle Button */
+#themeToggle {
+  transition: all 0.3s;
+}
+
+#themeToggle:hover {
+  transform: rotate(20deg);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Toast Animation */
+.toast {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.5s forwards;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .card-header h3 {
+    font-size: 1.2rem;
+  }
+  #addBtn {
+    font-size: 0.9rem;
+  }
+}
